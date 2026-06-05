@@ -1,0 +1,222 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\build\HPB_autogen\mocs_compilation_Debug.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\FramelessWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\TitleBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\SideBar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\MainWindow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\AppController.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\Pipeline.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\widgets\VideoView.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\widgets\DetectionOverlay.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\widgets\Toast.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\widgets\ToggleSwitch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\FaceDetector.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\OrtYuNet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\FaceTracker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\FaceRecognizer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\UserBank.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\CameraFrameSource.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\VideoFileFrameSource.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\CameraEnumerator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\Page.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\LivePage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\DevicesPage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\BlurPage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\PerformancePage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\PeoplePage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\PersonGalleryDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\AboutPage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\build\HPB_autogen\3YJK5W5UP7\qrc_app.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\build\HPB_autogen\mocs_compilation_Release.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\build\HPB_autogen\mocs_compilation_MinSizeRel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\build\HPB_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\FramelessWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\TitleBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\SideBar.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\MainWindow.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\AppController.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\app\Pipeline.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\widgets\VideoView.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\widgets\DetectionOverlay.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\widgets\Toast.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\widgets\ToggleSwitch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\FrameSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\Clock.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\Detection.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\FramePacket.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\BlurParams.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\BoundedQueue.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\InferenceBackend.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\FaceDetector.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\OrtYuNet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\FaceTracker.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\FaceRecognizer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\UserBank.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\CameraFrameSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\VideoFileFrameSource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\core\CameraEnumerator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\Page.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\LivePage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\DevicesPage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\BlurPage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\PerformancePage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\PeoplePage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\PersonGalleryDialog.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\src\pages\AboutPage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\build\CMakeFiles\cb8ba5a3c3d070a4e171174867f9d738\qrc_app.cpp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\klfou\Desktop\HPB - Hairy Palantir Balls\resources\app.qrc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{878A1BE5-741E-3A11-B7DD-9EE6BF3A35E6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{F787C904-EF95-3002-B50F-C8CB161EA3F9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{11D0A66D-EA6B-393B-9C52-933D3F20DBB4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

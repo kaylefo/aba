@@ -1,0 +1,326 @@
+/* ============================================================
+   HPB — Enterprise dark theme  (slate + cyan)
+   Surfaces
+     base          #0E1116   app background / center stage
+     panel/card    #161B22
+     elevated      #1F2630   inputs, ghost buttons
+     rail          #0B0E12   left icon rail (darkest)
+     border        #232A33
+     border-strong #2C3540
+   Text
+     primary       #E6EAF0
+     muted         #B6BEC9
+     dim           #8B94A3
+   Accent (cyan)
+     accent        #3DA9FC
+     accent-hover  #5CB8FD
+     accent-press  #2E93E6
+     accent-soft   rgba(61,169,252,0.14)
+   Status
+     ok #2BD98A   warn #F5A623   error #FF5C5C
+   ============================================================ */
+
+QWidget {
+    color: #E6EAF0;
+    background: transparent;
+    font-family: "Segoe UI";
+}
+QToolTip {
+    background: #1F2630;
+    color: #E6EAF0;
+    border: 1px solid #2C3540;
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+
+/* ---- Window chrome -------------------------------------------------- */
+#FramelessRoot {
+    background: #0E1116;
+    border: 1px solid #232A33;
+}
+
+#TitleBar {
+    background: #0B0E12;
+    border-bottom: 1px solid #232A33;
+}
+#TitleWordmark {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+}
+#TitleTagline {
+    font-size: 11px;
+    color: #8B94A3;
+    font-style: italic;
+}
+
+QToolButton#btnMin, QToolButton#btnMax, QToolButton#btnClose {
+    background: transparent;
+    border: none;
+    color: #B6BEC9;
+    font-family: "Segoe MDL2 Assets";
+    font-size: 10px;
+}
+QToolButton#btnMin:hover, QToolButton#btnMax:hover { background: #1F2630; }
+QToolButton#btnClose:hover  { background: #E0413E; color: #FFFFFF; }
+QToolButton#btnMin:pressed, QToolButton#btnMax:pressed { background: #171C24; }
+QToolButton#btnClose:pressed { background: #B5302E; }
+
+/* ---- Left icon rail ----------------------------------------------- */
+#SideBar {
+    background: #0B0E12;
+    border-right: 1px solid #232A33;
+}
+#BrandBlock { border-bottom: 1px solid #1A2027; }
+#BrandTitle {
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #3DA9FC;
+}
+#NavArea { background: transparent; }
+
+QPushButton#NavButton {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    margin: 0px 8px;
+    color: #8B94A3;
+}
+QPushButton#NavButton:hover   { background: #161B22; }
+QPushButton#NavButton:checked { background: rgba(61,169,252,0.14); }
+
+#NavIndicator {
+    background: #3DA9FC;
+    border-top-right-radius: 2px;
+    border-bottom-right-radius: 2px;
+}
+
+/* ---- Workspace surfaces ------------------------------------------- */
+#ContentRoot, #CenterStage { background: #0E1116; }
+#Drawer {
+    background: #12161C;
+    border-left: 1px solid #232A33;
+}
+#HeroBody { background: #0E1116; }
+#PageScroll, #PageBody, #HeroBody { background: transparent; }
+
+#PageTitle {
+    font-size: 21px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+#PageSubtitle { font-size: 12px; color: #8B94A3; }
+
+#PlaceholderCard {
+    background: #161B22;
+    border: 1px solid #232A33;
+    border-radius: 10px;
+}
+#PlaceholderText { font-size: 13px; color: #B6BEC9; }
+
+/* ---- About page --------------------------------------------------- */
+#AboutMark {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 6px;
+    color: #FFFFFF;
+}
+#AboutTagline { font-size: 14px; color: #3DA9FC; font-style: italic; }
+#AboutVersion { font-size: 12px; color: #8B94A3; }
+#AboutDescription { font-size: 13px; color: #B6BEC9; }
+#AboutLinks { font-size: 13px; }
+#AboutLinks a { color: #3DA9FC; text-decoration: none; }
+
+/* ---- Cards & form controls --------------------------------------- */
+#Card {
+    background: #161B22;
+    border: 1px solid #232A33;
+    border-radius: 10px;
+}
+#CardTitle {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #3DA9FC;
+}
+#FieldLabel { color: #B6BEC9; font-size: 13px; }
+#FieldHint  { color: #8B94A3; font-size: 12px; }
+
+/* Combo boxes */
+QComboBox#Combo {
+    background: #1F2630;
+    border: 1px solid #2C3540;
+    border-radius: 8px;
+    padding: 7px 12px;
+    color: #E6EAF0;
+    selection-background-color: #3DA9FC;
+}
+QComboBox#Combo:hover  { border-color: #38424F; }
+QComboBox#Combo:focus  { border-color: #3DA9FC; }
+QComboBox#Combo:disabled { color: #5C6470; background: #161B20; }
+QComboBox#Combo::drop-down {
+    border: none; width: 28px;
+    subcontrol-origin: padding; subcontrol-position: center right;
+}
+QComboBox#Combo::down-arrow {
+    image: none;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #8B94A3;
+    width: 0; height: 0; margin-right: 12px;
+}
+QComboBox QAbstractItemView {
+    background: #1F2630;
+    border: 1px solid #2C3540;
+    border-radius: 8px;
+    color: #E6EAF0;
+    outline: none;
+    selection-background-color: #3DA9FC;
+    selection-color: #06121C;
+    padding: 4px;
+}
+
+/* Buttons */
+QPushButton#Ghost {
+    background: #1F2630;
+    border: 1px solid #2C3540;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: #E6EAF0;
+    font-size: 13px;
+}
+QPushButton#Ghost:hover   { background: #252D38; border-color: #38424F; }
+QPushButton#Ghost:pressed { background: #1A212A; }
+QPushButton#Ghost:disabled{ color: #5C6470; background: #161B20; }
+
+QPushButton#Primary {
+    background: #3DA9FC;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 18px;
+    color: #06121C;
+    font-weight: 700;
+    font-size: 13px;
+}
+QPushButton#Primary:hover   { background: #5CB8FD; }
+QPushButton#Primary:pressed { background: #2E93E6; }
+QPushButton#Primary:disabled{ background: #243240; color: #5C6470; }
+
+/* Status indicator dot */
+#StatusDot {
+    min-width: 10px; max-width: 10px;
+    min-height: 10px; max-height: 10px;
+    border-radius: 5px;
+    background: #5C6470;
+}
+#StatusDot[state="idle"]       { background: #5C6470; }
+#StatusDot[state="connecting"] { background: #F5A623; }
+#StatusDot[state="ok"]         { background: #2BD98A; }
+#StatusDot[state="warn"]       { background: #F5A623; }
+#StatusDot[state="error"]      { background: #FF5C5C; }
+#StatusText { color: #B6BEC9; font-size: 13px; }
+
+/* Performance metric values */
+#MetricValue { color: #FFFFFF; font-size: 14px; font-weight: 600; }
+
+/* People page */
+#PersonCard {
+    background: #161B22;
+    border: 1px solid #232A33;
+    border-radius: 10px;
+}
+#Avatar {
+    background: #0E1116;
+    border: 1px solid #232A33;
+    border-radius: 8px;
+    color: #5C6470;
+    font-size: 12px;
+}
+#Avatar:hover { border-color: #3DA9FC; }
+#PersonName { color: #FFFFFF; font-size: 14px; font-weight: 600; }
+#GalleryDialog { background: #0E1116; }
+
+/* Toast notifications */
+#Toast {
+    background: #1F2630;
+    border: 1px solid #2C3540;
+    border-radius: 10px;
+}
+#Toast[level="error"] { border-color: #FF5C5C; }
+#Toast[level="warn"]  { border-color: #F5A623; }
+#Toast[level="info"]  { border-color: #3DA9FC; }
+#ToastText { color: #E6EAF0; font-size: 13px; font-weight: 600; }
+
+/* "Identifying" indicator on the Live view */
+#IdIndicator {
+    background: rgba(8, 10, 14, 0.78);
+    border: 1px solid #FF5C5C;
+    border-radius: 999px;
+    color: #FF7B7B;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+}
+
+/* ---- Live video stage, transport & HUD ---------------------------- */
+#VideoStage { background: #06080B; }
+
+#Transport {
+    background: #0B0E12;
+    border-top: 1px solid #232A33;
+}
+
+#Hud {
+    background: rgba(8, 10, 14, 0.78);
+    border: 1px solid #2C3540;
+    border-radius: 10px;
+}
+#HudKey {
+    color: #8B94A3;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+#HudValue { color: #FFFFFF; font-size: 13px; font-weight: 600; }
+
+#EmptyOverlay { background: transparent; }
+#EmptyText { color: #8B94A3; font-size: 14px; }
+
+/* ---- Sliders ------------------------------------------------------ */
+QSlider#BlurSlider::groove:horizontal {
+    height: 4px; background: #232A33; border-radius: 2px;
+}
+QSlider#BlurSlider::sub-page:horizontal { background: #3DA9FC; border-radius: 2px; }
+QSlider#BlurSlider::handle:horizontal {
+    background: #FFFFFF; width: 16px; height: 16px; margin: -7px 0; border-radius: 8px;
+}
+QSlider#BlurSlider::handle:horizontal:hover { background: #CDE7FF; }
+
+/* ---- Segmented controls ------------------------------------------- */
+QPushButton#Segment {
+    background: #1F2630;
+    border: 1px solid #2C3540;
+    padding: 7px 16px;
+    color: #B6BEC9;
+    font-size: 13px;
+}
+QPushButton#Segment[seg="left"]  { border-top-left-radius: 8px;  border-bottom-left-radius: 8px; }
+QPushButton#Segment[seg="mid"]   { border-left: none; }
+QPushButton#Segment[seg="right"] { border-top-right-radius: 8px; border-bottom-right-radius: 8px; border-left: none; }
+QPushButton#Segment:hover   { background: #252D38; }
+QPushButton#Segment:checked {
+    background: rgba(61,169,252,0.20);
+    border-color: #3DA9FC;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* ---- Scrollbars --------------------------------------------------- */
+QScrollBar:vertical { background: transparent; width: 10px; margin: 2px; }
+QScrollBar::handle:vertical { background: #232A33; border-radius: 4px; min-height: 30px; }
+QScrollBar::handle:vertical:hover { background: #38424F; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QScrollBar::add-page:vertical, QScrollBar::sub-page:vertical { background: transparent; }

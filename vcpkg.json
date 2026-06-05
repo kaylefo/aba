@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg/master/scripts/vcpkg.schema.json",
+  "name": "hpb",
+  "version-string": "0.1.0",
+  "description": "HPB - Hairy Palantir Balls: real-time privacy camera that blurs faces.",
+  "homepage": "https://hpb.local",
+  "dependencies": [
+    {
+      "name": "qtbase",
+      "default-features": false,
+      "features": ["widgets", "gui"]
+    },
+    "qtdeclarative",
+    "qtshadertools",
+    {
+      "name": "opencv4",
+      "default-features": false,
+      "features": ["dnn"]
+    },
+    "onnxruntime-gpu"
+  ],
+  "$note": "This manifest documents the dependency set per the original spec. The actual, time-boxed build path uses PREBUILT SDKs fetched by tools/get-deps.ps1 (Qt) and the later-slice scripts (OpenCV, ONNX Runtime + DirectML), consumed via CMAKE_PREFIX_PATH. Building Qt from source via vcpkg takes 1-3 hours / 20-40 GB and was explicitly out of scope for the user's time budget. See README.md."
+}
