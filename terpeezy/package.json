@@ -1,0 +1,19 @@
+{
+  "name": "terpeezy",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Terpeezy — conceptual cannabis brand with WebGL fluid resin physics",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  },
+  "dependencies": {
+    "gsap": "^3.15.0"
+  }
+}
