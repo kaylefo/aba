@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jiggle Box — Hyper Water</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="c"></canvas>
+    <header class="hud">
+      <div class="brand">
+        <span class="title">Jiggle Box</span>
+        <span class="sub">hyper-realistic water · SPH</span>
+      </div>
+      <div class="stats">
+        <span id="fps">— fps</span>
+        <span id="particles">— particles</span>
+      </div>
+    </header>
+    <aside class="panel">
+      <label>Jiggle
+        <input id="jiggle" type="range" min="0" max="100" value="72" />
+      </label>
+      <label>Viscosity
+        <input id="viscosity" type="range" min="0" max="100" value="28" />
+      </label>
+      <label>Fill
+        <input id="fill" type="range" min="20" max="85" value="55" />
+      </label>
+      <button id="shake" type="button">Hard shake</button>
+      <button id="reset" type="button">Reset</button>
+    </aside>
+    <p class="hint">Drag to orbit · scroll to zoom · box shakes on its own</p>
+  </div>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/addons/": "./vendor/three/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
